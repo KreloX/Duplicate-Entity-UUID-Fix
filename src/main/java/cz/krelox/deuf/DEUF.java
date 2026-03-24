@@ -36,7 +36,7 @@ public class DEUF {
             var existingEntity = level.getEntity(uuid);
 
             if (existingEntity != null && existingEntity != entity) {
-                var uuidNew = Mth.createInsecureUUID();
+                var uuidNew = Mth.createInsecureUUID(RANDOM);
                 while (level.getEntity(uuidNew) != null) {
                     uuidNew = Mth.createInsecureUUID(RANDOM);
                 }
