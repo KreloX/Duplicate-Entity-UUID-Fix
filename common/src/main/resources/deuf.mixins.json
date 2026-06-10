@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "cz.krelox.deuf.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "deuf.refmap.json",
+  "mixins": [
+    "ServerLevelMixin",
+    "PersistentEntitySectionManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
